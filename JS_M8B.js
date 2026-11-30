@@ -1,15 +1,15 @@
 /*
 Title: Assignment 3 -Magic 8 Ball
-Authors: Nikki (Busy Bee), Kyle (Github Repo Owner, Leader ig), Shreya (CSS Queen)
+Authors: Nikki (Busy Bee), Kyle (Github Repo Owner, Leader ig)
 
 Program Element List (10 Most Complex Concepts / Syntax used): switch statement, function declaration, Math.floor(), Math.random(), Math.ceil(),
 nested functions (actually do this or its stupid),document.getElementById("output").innerHTML
 
 
 
-Version: 10
+Version: 15
 
-Date: November 26th, 2026
+Date: November 30th, 2026
 
 
  */
