@@ -7,8 +7,8 @@ nested functions (actually do this or its stupid),document.getElementById("outpu
 
 
 
-Version: 17
-
+Version: 17.1.1
+(Big Update.Small Update.BugFix.BugFix)
 Date: November 30th, 2026
 
 
