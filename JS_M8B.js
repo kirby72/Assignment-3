@@ -2,7 +2,7 @@
 Title: Assignment 3 -Magic 8 Ball
 Authors: Nikki (Busy Bee), Kyle (Github Repo Owner, Leader ig), Shreya (CSS Queen)
 
-Program Element List (10 Most Complex Concepts / Syntax used): let variable declaration, switch statement, function declaration, Math.floor(), Math.random(), Math.ceil(),
+Program Element List (10 Most Complex Concepts / Syntax used): switch statement, function declaration, Math.floor(), Math.random(), Math.ceil(),
 nested functions (actually do this or its stupid),document.getElementById("output").innerHTML
 
 
