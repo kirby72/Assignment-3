@@ -60,7 +60,7 @@
 
 .footer {
   text-align: bottom;
-  margin-top: 20px;
+  bottom: 20px;
   font-size: 14px;
   color: #bf23ffff;
   position: absolute;
