@@ -1,19 +1,30 @@
+.question-container{
+  background-color: #000000;
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 20px;
+}
+
 .answer {
  color: #00ff00;
  transition: 0.5s;
- background-color: #000000;
- border-radius: 10px;
- padding: 10px;
- margin-top: 20px;
+}
+
+.answer:hover {
+  color: #ff0000;
+  transition: 0.5s;
+  cursor: help;
 }
 
 .output {
  color: #ff0000;
  transition: 0.5s;
- background-color: #000000;
- border-radius: 10px;
- padding: 10px;
- margin-top: 20px;
+}
+
+.output:hover {
+  color: #00ff00;
+  transition: 0.5s;
+  cursor: help;
 }
 
 .roll-Button {
