@@ -33,6 +33,11 @@ transition: 0.5s;
   text-align: center;
 }
 
+.magic-8-ball-image {
+  border-radius: 120px;
+  text-align: left;
+}
+
 .footer {
   text-align: bottom;
   margin-top: 20px;
