@@ -42,5 +42,6 @@ transition: 0.5s;
   text-align: bottom;
   margin-top: 20px;
   font-size: 14px;
-  color: #bf23ffff
+  color: #bf23ffff;
+  position: absolute;
 }
