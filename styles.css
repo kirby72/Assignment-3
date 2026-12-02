@@ -1,21 +1,41 @@
-.ans {
- color: green;
+.answer {
+ color: #00ff00;
  transition: 0.5s;
 }
 
-.out {
-color: red;
+.output {
+color: #ff0000;
 transition: 0.5s;
 }
 
 .roll-Button {
-border: aqua, 12px;
-color: blue;
+border: #00ffff, 12px;
+color: #0000ff;
 transition: 0.5s;
 }
 
 .roll-Button:hover {
-  background-color: blue;
-  color: aqua;
+  background-color: #0000ff;
+  color: #00ffff;
   transition: 0.5s;
+}
+
+.magic-8-ball {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background-color: #000000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  font-size: 24px;
+  text-align: center;
+}
+
+.footer {
+  text-align: bottom;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #bf23ffff
 }
