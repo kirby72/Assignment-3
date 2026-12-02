@@ -1,23 +1,32 @@
 .answer {
  color: #00ff00;
  transition: 0.5s;
+ background-color: #000000;
+ border-radius: 10px;
+ padding: 10px;
+ margin-top: 20px;
 }
 
 .output {
-color: #ff0000;
-transition: 0.5s;
+ color: #ff0000;
+ transition: 0.5s;
+ background-color: #000000;
+ border-radius: 10px;
+ padding: 10px;
+ margin-top: 20px;
 }
 
 .roll-Button {
-border: #00ffff, 12px;
-color: #0000ff;
-transition: 0.5s;
+ border: #00ffff, 120px;
+ color: #0000ff;
+ transition: 0.5s;
 }
 
 .roll-Button:hover {
   background-color: #0000ff;
   color: #00ffff;
   transition: 0.5s;
+  cursor: help;
 }
 
 .magic-8-ball {
@@ -26,7 +35,7 @@ transition: 0.5s;
   border-radius: 50%;
   background-color: #000000;
   display: flex;
-  justify-content: left;
+  justify-content: center;
   align-items: center;
   color: #ffffff;
   font-size: 24px;
