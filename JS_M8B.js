@@ -9,7 +9,7 @@ nested functions (actually do this or its stupid),document.getElementById("outpu
 
 Version: 17.1.1
 (Big Update.Small Update.BugFix.BugFix)
-Date: November 30th, 2026
+Date: December 8th, 2026
 
 
  */
@@ -130,16 +130,22 @@ console.log("        `'''''''`           ")
          
 
 //Introduction (Summary) Part 2 UI/UX 
-
-console.log("Welcome to the HASBRO MAGIC EIGHT BALL! We will take your questions and give you our prediction for the future.")
+alert("Welcome to the HASBRO MAGIC EIGHT BALL! We will take your questions and give you our prediction for the future.");
+console.log("Welcome to the HASBRO MAGIC EIGHT BALL! We will take your questions and give you our prediction for the future.");
 
 //Explanation (Rules, Instructions, Controls, Navigate, Manage User Expectations) Part 3 UI/UX
 
+alert("Type in your question, and watch as the HASBRO MAGIC EIGHT BALL reveals your fate! After the initial prompt, use our website to enter your question again and get another answer.");
+console.log("Type in your question, and watch as the HASBRO MAGIC EIGHT BALL reveals your fate! After the initial prompt, use our website to enter your question again and get another answer.");
 
 //User Input Part 4 UI/UX
 
+prompt("What is the question you would like to ask?", "Will I be rich?");
 //Reiterate User Input Part 4.5 UI/UX
 
+       //check if they put question mark, check if NaN, check length, .trim, .equals, string methods use conditionals, if not a question-> "Was that a question, or are you telling us?"
+
+       
 //Save Load Options (Main) Part 5
 
 //Output Part 6 
@@ -153,7 +159,7 @@ console.log("Welcome to the HASBRO MAGIC EIGHT BALL! We will take your questions
 Notes:
 
 we should probably add some console stuff too cuz mr. V wants the outputs in the console. DONT FORGET TO ADD A TERNERY-busy bee 
-
+We should add a textbox for HTML
 
 Test Code:
 
