@@ -23,6 +23,10 @@ let number_Thingy_That_Pretends_To_Be_Super_Important_Do_Not_Touch = Math.ceil((
 let userName;
 // Functions (Function Declarations) 
 
+    function All_The_Console_Logs() {
+
+    console.log(`your number is ${Random_Number_Generator_Device_Device} and your answer is that: ${document.getElementById("Modified-HTML-output").innerHTML}`); 
+    }
    function rollpart1() {
       Random_Number_Generator_Device_Device = Math.floor(Math.random() * 20) + 1; // generates a random number between (0-19) and adds 1 to make it between 1 and 20
       return Random_Number_Generator_Device_Device;
@@ -105,7 +109,7 @@ let userName;
        rollpart1();
        rollpart2();
        rollpart3();
-       console.log(`your number is ${Random_Number_Generator_Device_Device} and your answer is that: ${document.getElementById("Modified-HTML-output").innerHTML}`); 
+       All_The_Console_Logs()
    }
    //END of playGame()
 
@@ -132,7 +136,6 @@ console.log("     `-:::::::::::-'        ")
 console.log("        `'''''''`           ")
 
          
-
 //Introduction (Summary) Part 2 UI/UX 
 alert("Welcome to the HASBRO MAGIC EIGHT BALL! We will take your questions and give you our prediction for the future.");
 console.log("Welcome to the HASBRO MAGIC EIGHT BALL! We will take your questions and give you our prediction for the future."); 
@@ -149,7 +152,7 @@ userName ? console.log(`Hello, $userName!`)
 prompt("What is the question you would like to ask?", "Will I be rich?");
 //Reiterate User Input Part 4.5 UI/UX
 
-       //check if they put question mark, check if NaN, check length, .trim, .equals, string methods use conditionals, if not a question-> "Was that a question, or are you telling us?"
+//check if they put question mark, check if NaN, check length, .trim, .equals, string methods use conditionals, if not a question-> "Was that a question, or are you telling us?"
 
        
 //Save Load Options (Main) Part 5
