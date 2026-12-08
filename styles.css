@@ -35,6 +35,12 @@ border: 2px;
   text-align: center;
 }
 
+.Enter-Queries-Label {
+  color: #00ffff;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
 .footer {
   text-align: bottom;
   bottom: 20px;
