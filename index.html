@@ -13,17 +13,24 @@
     <header>
         <h1>Welcome to the Hasbro Magic 8 Ball Website</h1>
     </header>
+
     <main>
         <section id="content">
             <h1>Magic 8 Ball</h1>
-            <div class="magic-8-ball">
+            <div class="Enter-Queries">
                 <label for="Enter-Queries"></label>
                 <input type="text" id = "Enter-Queries" name = "Enter-Queries" placeholder="Will I ... ?">
             </div>
 
-            <div class="button-container">
-                <p>Click the button and find out the secrets of the universe</p>
-            <button id="askButton" onclick=rollTheDice() class = "roll-Button">Ask the Magic 8 Ball</button>
+            <div class="button-container-container">
+                <div class="button-container-1">
+                  <p>Click the button and find out the secrets of the universe</p>
+                </div>
+
+                <div class="button-container-2">
+                    <button id="askButton" onclick=rollTheDice() class = "roll-Button">Ask the Magic 8 Ball</button>
+                </div>
+            
             </div>
 
             <div class="image-container">

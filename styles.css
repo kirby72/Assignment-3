@@ -1,14 +1,7 @@
-.question-container{
-  background-color: #000000;
-  border-radius: 10px;
-  padding: 10px;
-  margin-top: 20px;
-  width: 90%;
-}
 
 .answer {
- color: #00ff00;
- transition: 0.5s;
+  color: #00ff00;
+  transition: 0.5s;
 }
 
 .answer:hover {
@@ -17,31 +10,19 @@
   cursor: help;
 }
 
-.output {
- color: #ff0000;
- transition: 0.5s;
+.button-container-1{
+  border: 2px;
 }
 
-.output:hover {
-  color: #00ff00;
-  transition: 0.5s;
-  cursor: help;
+.button-container-2 {
+border: 2px;
 }
 
-.roll-Button {
- border: #00ffff, 120px;
- color: #0000ff;
- transition: 0.5s;
+.button-container-container {
+  border: 2px;
 }
 
-.roll-Button:hover {
-  background-color: #0000ff;
-  color: #00ffff;
-  transition: 0.5s;
-  cursor: help;
-}
-
-.magic-8-ball {
+.Enter-Queries {
   width: 200px;
   height: 200px;
   border-radius: 30%;
@@ -54,11 +35,6 @@
   text-align: center;
 }
 
-.magic-8-ball-image {
-  border-radius: 120px;
-  text-align: left;
-}
-
 .footer {
   text-align: bottom;
   bottom: 20px;
@@ -66,3 +42,46 @@
   color: #bf23ffff;
   position: absolute;
 }
+
+.image-container {
+  border: 2px;
+}
+
+
+.magic-8-ball-image {
+  border-radius: 120px;
+  text-align: left;
+}
+
+
+.output {
+  color: #ff0000;
+  transition: 0.5s;
+}  
+
+.output:hover {
+  color: #00ff00;
+  transition: 0.5s;
+  cursor: help;
+}    
+
+.question-container{
+  background-color: #000000;
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 20px;
+  width: 60%;
+}
+
+.roll-Button {
+  border: #00ffff, 120px; 
+  color: #0000ff;
+  transition: 0.5s;
+} 
+
+.roll-Button:hover {
+  background-color: #0000ff;
+  color: #00ffff;
+  transition: 0.5s;
+  cursor: help;
+}  
