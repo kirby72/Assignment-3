@@ -21,22 +21,33 @@ let number_Thingy_That_Pretends_To_Be_Super_Important_Do_Not_Touch = Math.ceil((
 let user_Name;
 // Functions (Function Declarations) 
 
-    function Rip_the_question_from_the_user_input_and_inject_it_into_the_HTML_output() {
-        user_Question = document.getElementById("user-input").value;
-    }
-
-
-    function Game_Inject_Queries() 
+function True_Question_Detection() 
     {
-        Rip_the_question_from_the_user_input_and_inject_it_into_the_HTML_output();
+       
+       const user_Question = document.getElementById("Enter-Queries").value;
+
+        if (user_Question.length === 0)
+        {
+
+           return alert("Please enter a question before clicking the button.");
+        } 
+
+        if (!user_Question.includes("?"))
+             {
+             return alert("Please enter a valid question that includes a question mark.");
+             }
+        
+        console.log(`Your question is: ${user_Question}`);
         playGame();
-    }
+
+    }//END of function True_Question_Detection()
 
     function All_The_Console_Logs()
      {
         
         console.log(`your number is ${Random_Number_Generator_Device_Device} and your answer is that: ${document.getElementById("Modified-HTML-output").innerHTML}`); 
-    }
+    }//END of function All_The_Console_Logs()
+
    function rollpart1() {
       Random_Number_Generator_Device_Device = Math.floor(Math.random() * 20) + 1; // generates a random number between (0-19) and adds 1 to make it between 1 and 20
       return Random_Number_Generator_Device_Device;
@@ -187,5 +198,3 @@ Test Code:
 
 
 */
-
-
