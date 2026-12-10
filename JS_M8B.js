@@ -26,7 +26,7 @@ function True_Question_Detection()
        // Get the user input from the text box
        const user_Question = document.getElementById("Enter-Queries").value;
         // Check if the user input is empty or does not contain a question mark
-        if (user_Question.length === 0)
+        if (user_Question.length <= 2)
         {
 
            return alert("Please enter a question before clicking the button.");
