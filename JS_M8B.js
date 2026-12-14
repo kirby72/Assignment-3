@@ -178,7 +178,7 @@ function explanation() {
 
 
 //Introduction (Summary) Part 2 UI/UX 
-introduction():
+introduction();
 
 //Explanation (Rules, Instructions, Controls, Navigate, Manage User Expectations) Part 3 UI/UX
 explanation();
