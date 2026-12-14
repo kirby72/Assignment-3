@@ -20,6 +20,7 @@ border: 2px;
 
 .button-container-container {
   border: 0px;
+  margin-left: 50px;
 }
 
 .Enter-Queries {
@@ -44,6 +45,7 @@ border: 2px;
 .footer {
   text-align: bottom;
   bottom: 20px;
+  margin-left: 50px;
   font-size: 14px;
   color: #bf23ffff;
   position: absolute;
@@ -51,12 +53,14 @@ border: 2px;
 
 .image-container {
   border: 2px;
+  margin-left: 50px
 }
 
 
 .magic-8-ball-image {
   border-radius: 1000px;
   text-align: left;
+  margin-left: 50px
 }
 
 
@@ -77,6 +81,7 @@ border: 2px;
   padding: 10px;
   margin-top: 20px;
   width: 60%;
+  margin-left: 50px
 }
 
 .roll-Button {
