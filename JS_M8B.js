@@ -161,7 +161,7 @@ const True_Question_Detection = () =>  {
     
     function run_prompt() {
         first_Time_Run_Prompt = prompt("What is the question you would like to ask?", "Will I be rich?");
-        first_Time_Run_Prompt ? continue_prompt() : end_prompt();
+        first_Time_Run_Prompt ? end_prompt() : continue_prompt();
   }
 
     function continue_prompt() { 
