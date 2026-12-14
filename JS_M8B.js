@@ -25,38 +25,45 @@ let prompt_checker;
 // Functions (Function Declarations) 
 const True_Question_Detection = () =>  {
 
-    if (first_Time_Run_Prompt.length <= 2)
+	if (prompt_checker === true)
+	{
+
+		if (first_Time_Run_Prompt.trim().length <= 2)
+			{
+				end_prompt();
+			}
+			
+			if (!first_Time_Run_Prompt.trim().includes("?"))
         {
-             
-           return alert("Please enter a question before clicking the button.");
+					end_prompt();
         }
+				
+        console.log(`Your question is: ${first_Time_Run_Prompt}`);
 
-
-       // Get the user input from the text box
-        
-
-
-       const user_input = document.getElementById("Enter-Queries").value;
+				playGame();
+				// Get the user input from the text box
+				
+			} else {
+      const user_input = document.getElementById("Enter-Queries").value;
         // Check if the user input is empty or does not contain a question mark
-        if (user_input.length <= 2)
+        if (user_input.trim().length <= 2)
         {
-
-           return alert("Please enter a question before clicking the button.");
+          end_prompt()
         } 
 
-        if (!user_input.includes("?"))
-             {
-             return alert("Please enter a valid question that includes a question mark.");
-             }
+        if (!user_input.trim().includes("?"))
+        {
+          end_prompt()
+        }
         //log the user question to the console (for debugging purposes)
         console.log(`Your question is: ${user_input}`);
         // Call the playGame function to generate a random answer
         playGame();
-    
+			}
     }//END of function True_Question_Detection()
 
     function All_The_Console_Logs()
-     {
+    {
         // Log the random number and the answer to the console (more logs will be added later)
         console.log(`your number is ${Random_Number_Generator_Device_Device} and your answer is that: ${document.getElementById("Modified-HTML-output").innerHTML}`); 
     }//END of function All_The_Console_Logs()
@@ -144,20 +151,28 @@ const True_Question_Detection = () =>  {
    
    function playGame() {
 
-       rollpart1();
-       rollpart2();
-       rollpart3();
-       All_The_Console_Logs()
+      rollpart1();
+      rollpart2();
+      rollpart3();
+      All_The_Console_Logs()
        //
     }
     //END of playGame()
     
     function run_prompt() {
         first_Time_Run_Prompt = prompt("What is the question you would like to ask?", "Will I be rich?");
-        run_prompt ? playGame() : console.log("You did not enter a question.");
-   }
+        first_Time_Run_Prompt ? continue_prompt() : end_prompt();
+  }
 
+    function continue_prompt() { 
+			prompt_checker = true;
+			playGame();
+		}
 
+		function end_prompt() {
+			alert("You did not enter a question, please enter a valid question that includes a question mark before clicking the button.");
+			console.log("You did not enter a question please enter a valid question that includes a question mark before clicking the button.");
+		}
 //Beginning of Program
 
 //Title Screen (Ascii Art) Part 1 UI/UX 
@@ -165,7 +180,7 @@ const True_Question_Detection = () =>  {
 //Makes It Look More Professional 
 console.log(` "Seed" : ${number_Thingy_That_Pretends_To_Be_Super_Important_Do_Not_Touch}`   )
 //Makes It Look More Professional and also makes it look like a real magic 8 ball
-         
+        
 console.log("      .-:::::::::::-.       ")
 console.log("    .:::::::::::::::::.     ")
 console.log("   :::::::' .-. `:::::::    ")
