@@ -22,9 +22,9 @@ let user_Name;
 let first_Time_Run_Prompt;
 
 // Functions (Function Declarations) 
-const True_Question_Detection = (x) =>  {
+const True_Question_Detection = (x,y) =>  {
        // Get the user input from the text box
-       const x = document.getElementById("Enter-Queries").value;
+       let x = document.getElementById(`"${y}"`).value;
         // Check if the user input is empty or does not contain a question mark
         if (x.length <= 2)
         {
