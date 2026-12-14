@@ -30,12 +30,12 @@ const True_Question_Detection = () =>  {
 
 		if (first_Time_Run_Prompt.trim().length <= 2)
 			{
-				end_prompt();
+				return end_prompt();
 			}
 			
 			if (!first_Time_Run_Prompt.trim().includes("?"))
         {
-					end_prompt();
+					return end_prompt();
         }
 				
         console.log(`Your question is: ${first_Time_Run_Prompt}`);
@@ -48,12 +48,12 @@ const True_Question_Detection = () =>  {
         // Check if the user input is empty or does not contain a question mark
         if (user_input.trim().length <= 2)
         {
-          end_prompt()
+          return end_prompt();
         } 
 
         if (!user_input.trim().includes("?"))
         {
-          end_prompt()
+          return end_prompt();
         }
         //log the user question to the console (for debugging purposes)
         console.log(`Your question is: ${user_input}`);
@@ -172,6 +172,8 @@ const True_Question_Detection = () =>  {
 		function end_prompt() {
 			alert("You did not enter a question, please enter a valid question that includes a question mark before clicking the button.");
 			console.log("You did not enter a question please enter a valid question that includes a question mark before clicking the button.");
+			prompt_checker = false;
+			
 		}
 //Beginning of Program
 
