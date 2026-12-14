@@ -20,27 +20,39 @@ let Random_Number_Generator_Device_Device = 0; // variable to store the random n
 let number_Thingy_That_Pretends_To_Be_Super_Important_Do_Not_Touch = Math.ceil(((Math.floor(Math.random()) * 20) * (Math.floor(Math.random()) * 55 )));
 let user_Name;
 let first_Time_Run_Prompt;
+let prompt_checker;
 
 // Functions (Function Declarations) 
-const True_Question_Detection = (x) =>  {
+const True_Question_Detection = () =>  {
+
+    if (first_Time_Run_Prompt.length <= 2)
+        {
+             
+           return alert("Please enter a question before clicking the button.");
+        }
+
+
        // Get the user input from the text box
-       const x = document.getElementById("Enter-Queries").value;
+        
+
+
+       const user_input = document.getElementById("Enter-Queries").value;
         // Check if the user input is empty or does not contain a question mark
-        if (x.length <= 2)
+        if (user_input.length <= 2)
         {
 
            return alert("Please enter a question before clicking the button.");
         } 
 
-        if (!x.includes("?"))
+        if (!user_input.includes("?"))
              {
              return alert("Please enter a valid question that includes a question mark.");
              }
         //log the user question to the console (for debugging purposes)
-        console.log(`Your question is: ${x}`);
+        console.log(`Your question is: ${user_input}`);
         // Call the playGame function to generate a random answer
         playGame();
-
+    
     }//END of function True_Question_Detection()
 
     function All_The_Console_Logs()
@@ -132,14 +144,18 @@ const True_Question_Detection = (x) =>  {
    
    function playGame() {
 
-        rollpart1();
-        rollpart2();
-        rollpart3();
-        All_The_Console_Logs()
-        //
+       rollpart1();
+       rollpart2();
+       rollpart3();
+       All_The_Console_Logs()
+       //
+    }
+    //END of playGame()
+    
+    function run_prompt() {
+        first_Time_Run_Prompt = prompt("What is the question you would like to ask?", "Will I be rich?");
+        run_prompt ? playGame() : console.log("You did not enter a question.");
    }
-   //END of playGame()
-
 
 
 //Beginning of Program
@@ -189,7 +205,7 @@ user_Name = prompt("What is your name?");
 user_Name ? console.log(`Hello, ${user_Name}!`)
    : console.log("Hello!");
 
-first_Time_Run_Prompt = prompt("What is the question you would like to ask?", "Will I be rich?");
+run_prompt();
 
 
 //Reiterate User Input Part 4.5 UI/UX
