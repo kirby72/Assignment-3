@@ -225,7 +225,7 @@ function explanation() {
 }
 //END of explanation
 
-//Adds a check to the page window to ensure that the page is fully loaded before running the introduction and explanation functions 
+//Adds a check to the page window to ensure that the page is fully loaded before running the introduction and explanation functions followed by the prompt for the user's name and then runs the run_prompt function to start the game.
 window.addEventListener('load', () => { 
     
     //Introduction (Summary) Part 2 UI/UX 
@@ -233,16 +233,20 @@ window.addEventListener('load', () => {
 
     //Explanation (Rules, Instructions, Controls, Navigate, Manage User Expectations) Part 3 UI/UX
     explanation();
+
+    //User Input Part 4 UI/UX
+
+    user_Name = prompt("What is your name?");
+
+    //I'm gonna use a ternary operator here just cause we have to
+
+    user_Name ? console.log(`Hello, ${user_Name}!`)
+       : console.log("Hello!");
+    
+    run_prompt();
 });
 
 
-//User Input Part 4 UI/UX
-user_Name = prompt("What is your name?");
-//I'm gonna use a ternary operator here just cause we have to
-user_Name ? console.log(`Hello, ${user_Name}!`)
-   : console.log("Hello!");
-
-run_prompt();
 
 
 //Reiterate User Input Part 4.5 UI/UX
