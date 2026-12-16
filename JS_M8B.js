@@ -21,7 +21,7 @@ let number_Thingy_That_Pretends_To_Be_Super_Important_Do_Not_Touch = Math.ceil((
 let user_Name;
 let first_Time_Run_Prompt;
 let prompt_checker;
-
+let user_input;
 // Functions (Function Declarations) 
 const True_Question_Prompt_Detection = () =>  {
 
@@ -29,7 +29,7 @@ const True_Question_Prompt_Detection = () =>  {
 if (prompt_checker === false)  {
         
     // Get the user input from the text box
-    const user_input = document.getElementById("Enter-Queries").value;
+     user_input = document.getElementById("Enter-Queries").value;
     // Check if the user input is empty or does not contain a question mark
     if (user_input.trim().length <= 2)
         {
