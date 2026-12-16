@@ -24,48 +24,49 @@ let prompt_checker;
 
 // Functions (Function Declarations) 
 const True_Question_Prompt_Detection = () =>  {
+
+    //checks if the prompt_checker variable is false, which means that the user used the html input box instead of the prompt.
+if (prompt_checker === false)  {
+        
+    // Get the user input from the text box
+    const user_input = document.getElementById("Enter-Queries").value;
+    // Check if the user input is empty or does not contain a question mark
+    if (user_input.trim().length <= 2)
+        {
+            return end_prompt();
+        } 
+            
+    if (!user_input.trim().includes("?"))
+        {
+        return end_prompt();
+        }
+
+        //log the user question to the console (for debugging purposes)
+        console.log(`Your question is: ${user_input}`);
+          // Call the playGame function to generate a random answer
+         playGame();
+    }
     //checks if the prompt_checker variable is true, which means that the user used the prompt instead of the html input box.
 	if (prompt_checker === true)
-	{
+	    {
         //checks if the first_Time_Run_Prompt variable is empty or does not contain a question mark
 		if (first_Time_Run_Prompt.trim().length <= 2)
 			{
 				return end_prompt();
 			}
 			
-			if (!first_Time_Run_Prompt.trim().includes("?"))
-        {
-					return end_prompt();
-        }
-				
+		if (!first_Time_Run_Prompt.trim().includes("?"))
+            {
+				return end_prompt();
+            }
+        
         console.log(`Your question is: ${first_Time_Run_Prompt}`);
-
-				playGame();
+        prompt_checker = false;
+		playGame();
 				
-		}
+	}
 
-            //checks if the prompt_checker variable is false, which means that the user used the html input box instead of the prompt.
-        if (prompt_checker === false)  {
-                
-            // Get the user input from the text box
-            const user_input = document.getElementById("Enter-Queries").value;
-            // Check if the user input is empty or does not contain a question mark
-            if (user_input.trim().length <= 2)
-                {
-                    return end_prompt();
-                } 
-                    
-            if (!user_input.trim().includes("?"))
-                {
-                return end_prompt();
-                }
-
-            //log the user question to the console (for debugging purposes)
-            console.log(`Your question is: ${user_input}`);
-            // Call the playGame function to generate a random answer
-             playGame();
-			}
-    }//END of function True_Question_Prompt_Detection()
+ }//END of function True_Question_Prompt_Detection()
 
     function All_The_Console_Logs()
         {
