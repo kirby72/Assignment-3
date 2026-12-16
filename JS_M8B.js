@@ -61,19 +61,27 @@ if (prompt_checker === false)  {
             }
         
         console.log(`Your question is: ${first_Time_Run_Prompt}`);
-        prompt_checker = false;
 		playGame();
-				
+        
 	}
+    
+}//END of function True_Question_Prompt_Detection()
 
- }//END of function True_Question_Prompt_Detection()
+function All_The_Console_Logs()
+{   //checks if the prompt_checker variable is false, which means that the user used the html input box instead of the prompt.
+    if (prompt_checker === false) {
+    console.log(`To answer your question, ${user_input} the answer is: ${document.getElementById("Modified-HTML-output").innerHTML}`); 
+    alert(`To answer your question, ${user_input} the answer is: ${document.getElementById("Modified-HTML-output").innerHTML}`);
+}
+//checks if the prompt_checker variable is true, which means that the user used the prompt instead of the html input box.
+if (prompt_checker === true) {
+    console.log(`To answer your question, ${first_Time_Run_Prompt} the answer is: ${document.getElementById("Modified-HTML-output").innerHTML} `);
+    alert(`To answer your question, ${first_Time_Run_Prompt} the answer is: ${document.getElementById("Modified-HTML-output").innerHTML} `);
+    prompt_checker = false;
+    }
+    
 
-    function All_The_Console_Logs()
-        {
-        // Log the random number and the answer to the console (more logs will be added later)
-        console.log(`your number is ${Random_Number_Generator_Device_Device} and your answer is that: ${document.getElementById("Modified-HTML-output").innerHTML}`); 
-        alert(`your number is ${Random_Number_Generator_Device_Device} and your answer is that: ${document.getElementById("Modified-HTML-output").innerHTML}`);
-        }//END of function All_The_Console_Logs()
+} //END of function All_The_Console_Logs()
 
    function rollpart1() {
         Random_Number_Generator_Device_Device = Math.floor(Math.random() * 20) + 1; // generates a random number between (0-19) and adds 1 to make it between 1 and 20
