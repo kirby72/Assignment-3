@@ -71,6 +71,7 @@ const True_Question_Prompt_Detection = () =>  {
         {
         // Log the random number and the answer to the console (more logs will be added later)
         console.log(`your number is ${Random_Number_Generator_Device_Device} and your answer is that: ${document.getElementById("Modified-HTML-output").innerHTML}`); 
+        alert(`your number is ${Random_Number_Generator_Device_Device} and your answer is that: ${document.getElementById("Modified-HTML-output").innerHTML}`);
         }//END of function All_The_Console_Logs()
 
    function rollpart1() {
