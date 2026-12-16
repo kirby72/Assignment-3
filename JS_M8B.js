@@ -70,8 +70,8 @@ if (prompt_checker === false)  {
 function All_The_Console_Logs()
 {   //checks if the prompt_checker variable is false, which means that the user used the html input box instead of the prompt.
     if (prompt_checker === false) {
-    console.log(`To answer your question to ${user_input} the answer is: ${document.getElementById("Modified-HTML-output").innerHTML}`); 
-    alert(`To answer your question to ${user_input} the answer is: ${document.getElementById("Modified-HTML-output").innerHTML}`);
+    console.log(`To answer your question: ${user_input} The answer is: ${document.getElementById("Modified-HTML-output").innerHTML}`); 
+    alert(`To answer your question: ${user_input} The answer is: ${document.getElementById("Modified-HTML-output").innerHTML}`);
 }
 //checks if the prompt_checker variable is true, which means that the user used the prompt instead of the html input box.
 if (prompt_checker === true) {
