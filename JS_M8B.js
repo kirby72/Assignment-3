@@ -24,10 +24,10 @@ let prompt_checker;
 
 // Functions (Function Declarations) 
 const True_Question_Prompt_Detection = () =>  {
-
+    //checks if the prompt_checker variable is true, which means that the user used the prompt instead of the html input box.
 	if (prompt_checker === true)
 	{
-
+        //checks if the first_Time_Run_Prompt variable is empty or does not contain a question mark
 		if (first_Time_Run_Prompt.trim().length <= 2)
 			{
 				return end_prompt();
@@ -41,39 +41,41 @@ const True_Question_Prompt_Detection = () =>  {
         console.log(`Your question is: ${first_Time_Run_Prompt}`);
 
 				playGame();
-				// Get the user input from the text box
 				
-			}
-    
-          if (prompt_checker === false)  {
+		}
 
-      const user_input = document.getElementById("Enter-Queries").value;
-        // Check if the user input is empty or does not contain a question mark
-        if (user_input.trim().length <= 2)
-        {
-          return end_prompt();
-        } 
+            //checks if the prompt_checker variable is false, which means that the user used the html input box instead of the prompt.
+        if (prompt_checker === false)  {
+                
+            // Get the user input from the text box
+            const user_input = document.getElementById("Enter-Queries").value;
+            // Check if the user input is empty or does not contain a question mark
+            if (user_input.trim().length <= 2)
+                {
+                    return end_prompt();
+                } 
+                    
+            if (!user_input.trim().includes("?"))
+                {
+                return end_prompt();
+                }
 
-        if (!user_input.trim().includes("?"))
-        {
-          return end_prompt();
-        }
-        //log the user question to the console (for debugging purposes)
-        console.log(`Your question is: ${user_input}`);
-        // Call the playGame function to generate a random answer
-        playGame();
+            //log the user question to the console (for debugging purposes)
+            console.log(`Your question is: ${user_input}`);
+            // Call the playGame function to generate a random answer
+             playGame();
 			}
-    }//END of function True_Question_Detection()
+    }//END of function True_Question_Prompt_Detection()
 
     function All_The_Console_Logs()
-    {
+        {
         // Log the random number and the answer to the console (more logs will be added later)
         console.log(`your number is ${Random_Number_Generator_Device_Device} and your answer is that: ${document.getElementById("Modified-HTML-output").innerHTML}`); 
-    }//END of function All_The_Console_Logs()
+        }//END of function All_The_Console_Logs()
 
    function rollpart1() {
-      Random_Number_Generator_Device_Device = Math.floor(Math.random() * 20) + 1; // generates a random number between (0-19) and adds 1 to make it between 1 and 20
-      return Random_Number_Generator_Device_Device;
+        Random_Number_Generator_Device_Device = Math.floor(Math.random() * 20) + 1; // generates a random number between (0-19) and adds 1 to make it between 1 and 20
+        return Random_Number_Generator_Device_Device;
     }
     //END of function rollpart1()
 
