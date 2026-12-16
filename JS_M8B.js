@@ -225,12 +225,16 @@ function explanation() {
 }
 //END of explanation
 
+//Adds a check to the page window to ensure that the page is fully loaded before running the introduction and explanation functions 
+window.addEventListener('load', () => { 
+    
+    //Introduction (Summary) Part 2 UI/UX 
+    introduction();
 
-//Introduction (Summary) Part 2 UI/UX 
-introduction();
+    //Explanation (Rules, Instructions, Controls, Navigate, Manage User Expectations) Part 3 UI/UX
+    explanation();
+});
 
-//Explanation (Rules, Instructions, Controls, Navigate, Manage User Expectations) Part 3 UI/UX
-explanation();
 
 //User Input Part 4 UI/UX
 user_Name = prompt("What is your name?");
