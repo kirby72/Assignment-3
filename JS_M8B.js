@@ -23,7 +23,7 @@ let first_Time_Run_Prompt;
 let prompt_checker;
 
 // Functions (Function Declarations) 
-const True_Question_Detection = () =>  {
+const True_Question_Prompt_Detection = () =>  {
 
 	if (prompt_checker === true)
 	{
@@ -43,7 +43,10 @@ const True_Question_Detection = () =>  {
 				playGame();
 				// Get the user input from the text box
 				
-			} else {
+			}
+    
+          if (prompt_checker === false)  {
+
       const user_input = document.getElementById("Enter-Queries").value;
         // Check if the user input is empty or does not contain a question mark
         if (user_input.trim().length <= 2)
@@ -160,13 +163,14 @@ const True_Question_Detection = () =>  {
     //END of playGame()
     
     function run_prompt() {
-        first_Time_Run_Prompt = prompt("What is the question you would like to ask?", "Will I be rich?");
+        first_Time_Run_Prompt = prompt("What is the question you would like to ask?", "");
+
         first_Time_Run_Prompt ? continue_prompt() : end_prompt();
   }
 
     function continue_prompt() { 
 			prompt_checker = true;
-			playGame();
+			True_Question_Prompt_Detection();
 		}
 
 		function end_prompt() {
