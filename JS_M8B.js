@@ -225,6 +225,13 @@ function explanation() {
 }
 //END of explanation
 
+function thanks() {
+    alert("Thank you for using the HASBRO MAGIC EIGHT BALL. If you'd like to continue, please use the text box in the website. Have a great day!");
+    console.log("Thank you for using the HASBRO MAGIC EIGHT BALL. If you'd like to continue, please use the text box in the website. Have a great day!");
+}
+
+
+
 //Adds a check to the page window to ensure that the page is fully loaded before running the introduction and explanation functions followed by the prompt for the user's name and then runs the run_prompt function to start the game.
 window.addEventListener('load', () => { 
     
@@ -238,27 +245,26 @@ window.addEventListener('load', () => {
 
     user_Name = prompt("What is your name?");
 
-    //I'm gonna use a ternary operator here just cause we have to
-
+    //Reiterate User Input Part 4.5 UI/UX
     user_Name ? console.log(`Hello, ${user_Name}!`)
        : console.log("Hello!");
     
     run_prompt();
+
+    //Thank you message Part 7
+    thanks();
 });
 
-
-
-
-//Reiterate User Input Part 4.5 UI/UX
-
-//check if they put question mark, check if NaN, check length, .trim, .equals, string methods use conditionals, if not a question-> "Was that a question, or are you telling us?"
 
        
 //Save Load Options (Main) Part 5
 
+
 //Output Part 6 
 
-//Thank you message Part 7
+
+
+
 
 //Ending of Program
 
