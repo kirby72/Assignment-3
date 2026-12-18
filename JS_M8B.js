@@ -230,6 +230,9 @@ function thanks() {
     console.log("Thank you for using the HASBRO MAGIC EIGHT BALL. If you'd like to continue, please use the text box in the website. Have a great day!");
 }
 
+function Refresh_Page() {
+    window.reload();
+}
 
 
 //Adds a check to the page window to ensure that the page is fully loaded before running the introduction and explanation functions followed by the prompt for the user's name and then runs the run_prompt function to start the game.
