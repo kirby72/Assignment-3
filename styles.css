@@ -45,7 +45,8 @@ border: 2px;
 .footer {
   text-align: bottom;
   bottom: 20px;
-  margin-left: 120px;
+  margin-left: 180px;
+  margin-top: 20px;
   font-size: 14px;
   color: #bf23ffff;
   position: absolute;
